@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SINCO STUDIOS | Premium Web Design</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="noise-overlay"></div>
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="nav-logo-icon">S</div>
+                <span class="nav-logo-text">SINCO</span>
+            </a>
+            
+            <div class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact" class="nav-cta">Get Started</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-bg">
+            <div class="hero-bg-gradient"></div>
+            <div class="hero-bg-gradient-2"></div>
+            <div class="hero-grid"></div>
+        </div>
+        
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                Accepting New Projects
+            </div>
+            
+            <h1 class="hero-title">
+                Websites that <span class="accent">elevate</span> your brand
+            </h1>
+            
+            <p class="hero-subtitle">
+                Premium custom websites for barbers, salons, and luxury brands. 
+                Designed to impress. Built to convert.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="#pricing" class="btn btn-primary">
+                    View Plans <i class="fas fa-arrow-right"></i>
+                </a>
+                <a href="#how-it-works" class="btn btn-secondary">
+                    How It Works
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="48">0</div>
+                    <div class="hero-stat-label">Hour Delivery</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="100">0</div>
+                    <div class="hero-stat-label">% Satisfaction</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="30">0</div>
+                    <div class="hero-stat-label">+ Sites Delivered</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section id="how-it-works">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-label">Process</span>
+                <h2 class="section-title">How it works</h2>
+                <p class="section-subtitle">From idea to launch in 4 simple steps</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card reveal reveal-delay-1">
+                    <div class="step-number">1</div>
+                    <h3 class="step-title">You Pick a Plan</h3>
+                    <p class="step-desc">Choose Starter, Standard, or Premium based on your needs</p>
+                </div>
+                <div class="step-card reveal reveal-delay-2">
+                    <div class="step-number">2</div>
+                    <h3 class="step-title">We Discuss</h3>
+                    <p class="step-desc">Share your vision — I'll design exactly what you want</p>
+                </div>
+                <div class="step-card reveal reveal-delay-3">
+                    <div class="step-number">3</div>
+                    <h3 class="step-title">I Build It</h3>
+                    <p class="step-desc">Your site is crafted in 24–72 hours, pixel-perfect</p>
+                </div>
+                <div class="step-card reveal reveal-delay-4">
+                    <div class="step-number">4</div>
+                    <h3 class="step-title">You Go Live</h3>
+                    <p class="step-desc">I handle deployment — your site is live worldwide</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-label">Pricing</span>
+                <h2 class="section-title">Choose your plan</h2>
+                <p class="section-subtitle">Simple, transparent pricing. No hidden fees.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <div class="pricing-card reveal reveal-delay-1" data-plan="Starter" data-price="299">
+                    <h3 class="pricing-name">Starter</h3>
+                    <p class="pricing-desc">Perfect for getting online fast</p>
+                    <div class="pricing-price">$299<span> USD</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 4-page website</li>
+                        <li><i class="fas fa-check"></i> Mobile responsive</li>
+                        <li><i class="fas fa-check"></i> Contact form</li>
+                        <li><i class="fas fa-check"></i> Basic SEO setup</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Gallery section</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Custom domain setup</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Booking system</li>
+                    </ul>
+                    <button class="btn-select-plan" onclick="selectPlan('Starter', '299')">Select Plan</button>
+                </div>
+
+                <div class="pricing-card featured reveal reveal-delay-2" data-plan="Standard" data-price="599">
+                    <h3 class="pricing-name">Standard</h3>
+                    <p class="pricing-desc">Most popular for businesses</p>
+                    <div class="pricing-price">$599<span> USD</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 6-page website</li>
+                        <li><i class="fas fa-check"></i> Mobile responsive</li>
+                        <li><i class="fas fa-check"></i> Contact form</li>
+                        <li><i class="fas fa-check"></i> Advanced SEO</li>
+                        <li><i class="fas fa-check"></i> Gallery section</li>
+                        <li><i class="fas fa-check"></i> Custom domain setup</li>
+                        <li class="disabled"><i class="fas fa-times"></i> Booking system</li>
+                    </ul>
+                    <button class="btn-select-plan" onclick="selectPlan('Standard', '599')">Select Plan</button>
+                </div>
+
+                <div class="pricing-card reveal reveal-delay-3" data-plan="Premium" data-price="999">
+                    <h3 class="pricing-name">Premium</h3>
+                    <p class="pricing-desc">The complete package</p>
+                    <div class="pricing-price">$999<span> USD</span></div>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 6-page website</li>
+                        <li><i class="fas fa-check"></i> Mobile responsive</li>
+                        <li><i class="fas fa-check"></i> Contact form</li>
+                        <li><i class="fas fa-check"></i> Full SEO package</li>
+                        <li><i class="fas fa-check"></i> Gallery + video</li>
+                        <li><i class="fas fa-check"></i> Custom domain setup</li>
+                        <li><i class="fas fa-check"></i> Booking system</li>
+                    </ul>
+                    <button class="btn-select-plan" onclick="selectPlan('Premium', '999')">Select Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARE TABLE -->
+    <section>
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-label">Compare</span>
+                <h2 class="section-title">Full feature breakdown</h2>
+            </div>
+
+            <div class="compare-table-wrapper reveal">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Starter</th>
+                            <th>Standard</th>
+                            <th>Premium</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Number of pages</td><td>4</td><td>6</td><td>6</td></tr>
+                        <tr><td>Mobile responsive</td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                        <tr><td>Contact form</td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                        <tr><td>SEO optimization</td><td>Basic</td><td>Advanced</td><td>Full Package</td></tr>
+                        <tr><td>Gallery section</td><td><i class="fas fa-times cross"></i></td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                        <tr><td>Domain setup</td><td><i class="fas fa-times cross"></i></td><td><i class="fas fa-check check"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                        <tr><td>Booking system</td><td><i class="fas fa-times cross"></i></td><td><i class="fas fa-times cross"></i></td><td><i class="fas fa-check check"></i></td></tr>
+                        <tr><td>Delivery time</td><td>72 hours</td><td>48 hours</td><td>24 hours</td></tr>
+                        <tr><td>Post-launch support</td><td>—</td><td>—</td><td>1 month</td></tr>
+                        <tr><td>Price</td><td><strong>$299</strong></td><td><strong>$599</strong></td><td><strong>$999</strong></td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="section-container">
+            <div class="section-header reveal">
+                <span class="section-label">FAQ</span>
+                <h2 class="section-title">Frequently asked</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-question">How does the process work? <i class="fas fa-plus"></i></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">You pick a plan, fill out the form, and I'll reach out within 24 hours. After we discuss your vision, I build your site in 24–72 hours and handle deployment. Your site goes live with zero hassle.</div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">What do I need to provide? <i class="fas fa-plus"></i></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">Your brand name, a few photos of your work, your services list, social media links, and any specific design preferences. Don't have all of that? No problem — I can work with whatever you have.</div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">Can I update the site myself later? <i class="fas fa-plus"></i></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">Absolutely. I can set you up with easy editing access, or you can hire me for updates anytime. Premium plan includes 1 month of free updates.</div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">Do you offer refunds? <i class="fas fa-plus"></i></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">If you're not satisfied with the first draft, I'll revise until you are. If after 2 revisions you still don't love it, you get a full refund — no questions asked.</div></div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">Will my site work on phones? <i class="fas fa-plus"></i></button>
+                    <div class="faq-answer"><div class="faq-answer-inner">Yes. Every site I build is fully responsive — it looks and works perfectly on mobile, tablet, and desktop. Over 60% of traffic is mobile, so I take this very seriously.</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT CTA -->
+    <section id="contact" style="text-align: center;">
+        <div class="section-container reveal">
+            <span class="section-label">Get in touch</span>
+            <h2 class="section-title">Ready to elevate your brand?</h2>
+            <p class="section-subtitle" style="margin-bottom: 2rem;">DM me on Instagram or send an email — let's build something great together.</p>
+            <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+                <a href="https://instagram.com/sinco.studios" target="_blank" class="btn btn-primary">
+                    <i class="fab fa-instagram"></i> @sinco.studios
+                </a>
+                <a href="mailto:yassinelaraby18@gmail.com" class="btn btn-secondary">
+                    <i class="fas fa-envelope"></i> yassinelaraby18@gmail.com
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <div class="footer-logo-icon">S</div>
+                        <strong style="font-family: 'Playfair Display', serif; letter-spacing: 2px;">SINCO</strong>
+                    </div>
+                    <p>Premium websites for barbers, salons, and luxury brands worldwide. Designed to impress.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#pricing">Pricing</a>
+                    <a href="#faq">FAQ</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div>
+                    <h4 style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 1rem;">Follow Us</h4>
+                    <div class="footer-social">
+                        <a href="https://instagram.com/sinco.studios" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="mailto:yassinelaraby18@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SINCO STUDIOS. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ORDER MODAL -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            
+            <div class="modal-plan-info">
+                <div class="modal-plan-name" id="modalPlanName">Standard</div>
+                <div class="modal-plan-price" id="modalPlanPrice">$599</div>
+            </div>
+
+            <form id="orderForm">
+                <input type="hidden" id="formPlan" name="plan" value="">
+                <input type="hidden" id="formPrice" name="price" value="">
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Your Name *</label>
+                        <input type="text" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Business Name *</label>
+                        <input type="text" name="business" placeholder="Your brand" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Email *</label>
+                        <input type="email" name="email" placeholder="you@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone (optional)</label>
+                        <input type="tel" name="phone" placeholder="+1 234 567 890">
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>City / Country *</label>
+                    <input type="text" name="location" placeholder="New York, USA" required>
+                </div>
+                
+                <div class="form-group">
+                    <label>Tell me about your business</label>
+                    <textarea name="message" placeholder="Describe your brand, what you do, and what you're looking for..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit" id="submitBtn">
+                    <span id="submitText">Send My Order</span>
+                    <span id="submitLoader" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                </button>
+            </form>
+
+            <div class="form-success" id="formSuccess">
+                <div class="form-success-icon">✓</div>
+                <h3 style="font-family: 'Playfair Display', serif; margin-bottom: 0.5rem;">Order Received!</h3>
+                <p style="color: var(--text-secondary);">I'll get back to you within 24 hours.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
